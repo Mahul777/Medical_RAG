@@ -1,0 +1,51 @@
+2026-03-12 14:07:02,436 - INFO - Starting the process to create vector store from PDFs...
+2026-03-12 14:07:02,436 - INFO - Data directory data/ exists
+2026-03-12 14:07:15,438 - INFO - Loaded 759 PDF documents
+2026-03-12 14:07:15,438 - INFO - Splitting 759 documents into chunks
+2026-03-12 14:07:15,581 - INFO - Split documents into 7080 chunks
+2026-03-12 14:07:15,581 - INFO - Creating a new vector store...
+2026-03-12 14:07:15,581 - ERROR - Failed to create HuggingFace embedding model: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`.
+2026-03-12 14:07:15,581 - ERROR - Failed to create new vector store: Failed to create HuggingFace embedding model: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`. | Error: None | File: C:\Users\sahus\OneDrive\Desktop\Medical RAG Chatbot\app\components\embedding5.py | Line: 20
+2026-03-12 14:07:15,581 - ERROR - Custom error occurred: Failed to create new vector store: Failed to create HuggingFace embedding model: Could not import sentence_transformers python package. Please install it with `pip install sentence-transformers`. | Error: None | File: C:\Users\sahus\OneDrive\Desktop\Medical RAG Chatbot\app\components\embedding5.py | Line: 20 | Error: None | File: C:\Users\sahus\OneDrive\Desktop\Medical RAG Chatbot\app\components\vector_store6.py | Line: 48
+2026-03-12 14:16:24,579 - INFO - Starting the process to create vector store from PDFs...
+2026-03-12 14:16:24,580 - INFO - Data directory data/ exists
+2026-03-12 14:16:41,364 - INFO - Loaded 759 PDF documents
+2026-03-12 14:16:41,364 - INFO - Splitting 759 documents into chunks
+2026-03-12 14:16:41,550 - INFO - Split documents into 7080 chunks
+2026-03-12 14:16:41,550 - INFO - Creating a new vector store...
+2026-03-12 14:16:41,550 - INFO - Use pytorch device_name: cpu
+2026-03-12 14:16:41,550 - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-03-12 14:16:42,209 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:42,210 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:42,463 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:42,476 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:42,729 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:42,740 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:42,999 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:43,011 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md "HTTP/1.1 200 OK"
+2026-03-12 14:16:43,271 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:43,289 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:43,524 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:43,551 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:43,804 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-03-12 14:16:44,030 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:44,062 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:44,425 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:44,425 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-12 14:16:44,700 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:44,952 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:44,960 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:45,224 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-03-12 14:16:45,486 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-03-12 14:16:45,843 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-12 14:16:45,856 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-03-12 14:16:46,099 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-03-12 14:16:46,116 - INFO - HuggingFace embedding model created successfully.
+2026-03-12 14:20:31,883 - INFO - Loading faiss with AVX512 support.
+2026-03-12 14:20:31,883 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-03-12 14:20:31,883 - INFO - Loading faiss with AVX2 support.
+2026-03-12 14:20:32,297 - INFO - Successfully loaded faiss with AVX2 support.
+2026-03-12 14:20:32,506 - INFO - Saving vector store...
+2026-03-12 14:20:32,549 - INFO - New vector store created successfully.
+2026-03-12 14:20:32,549 - INFO - Vector store created successfully.

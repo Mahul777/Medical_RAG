@@ -1,0 +1,26 @@
+# requirements.txt
+
+# LangChain & LangChain Community: The framework for building the chatbot.
+langchain
+langchain-community
+
+# langchain-huggingface: To connect with Hugging Face models.
+langchain-huggingface
+
+# faiss-cpu: Your "vector database" to store and search medical data.
+faiss-cpu
+
+# pypdf: To read and parse PDF files.
+pypdf
+
+# huggingface-hub: To interact with Hugging Face models.
+huggingface-hub
+
+# flask: To build the web interface.
+flask
+
+# python-dotenv: To securely handle your API keys.
+python-dotenv
+
+# sentence-transformers: For creating embeddings
+sentence-transformers
